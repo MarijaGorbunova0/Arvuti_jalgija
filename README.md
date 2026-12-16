@@ -28,3 +28,11 @@ seatud päevase eesmärgiga.
 - automaatne käivitumine arvuti käivitamisel (ilma küsimata)
 - ilusam teavitus (töölauateade)
 - graafilise kasutajaliidese lisamine
+
+## Graafiline kasutajaliides
+    python gui.py
+
+Käivita jälgimine nupuga „Alusta jälgimist“. Eesmärki saab muuta tundides.
+Andmed salvestatakse iga 30 sekundi järel ning peatamisel ja akna sulgemisel.
+Ära käivita käsurea jälgimist ja graafilist jälgimist korraga.
+Tkinter kuulub tavaliselt Windowsi Pythoni paigaldusse; Ubuntu puhul võib vaja minna paketti python3-tk.
